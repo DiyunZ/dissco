@@ -211,7 +211,8 @@ int main(int argc, char *argv[])
     // registry).
     if (qEnvironmentVariableIsSet("DISSCO_TEST_RESULT_STRING_WRAP"))
         return runResultStringWrapTest();
-    // The Note page offers the marks CMOD prints (needs the registry).
+    // The Note page and a notation Bottom's mark list offer the marks CMOD
+    // prints (needs the registry).
     if (qEnvironmentVariableIsSet("DISSCO_TEST_NOTATION_MARKS"))
         return runNotationMarksTest();
 #endif
